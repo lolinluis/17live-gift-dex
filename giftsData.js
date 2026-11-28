@@ -87,7 +87,7 @@ const giftsDatabase = {
         Capybara: { // 卡皮巴拉 "Capibara"
             title: "卡皮巴拉",
             price: 20,
-            maxCoins: "約 ??? 寶寶幣",
+            maxCoins: "約 16,000 寶寶幣",
             levels: [
                 { level: "LV 0", name: "水豚呆呆", rarity: "★☆☆☆☆", desc: "【基礎起點】頭頂著一顆橘子呆坐的水豚。", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2502_tw_upgrade_b_lv0-ver-1.png" },
                 { level: "LV 1", name: "泡湯卡皮巴拉", rarity: "★☆☆☆☆", desc: "【萌感升級】水豚舒適地泡在木桶溫泉中，冒出愛心蒸氣。", reqCount: "累計送出 100 個", img: "https://cdn.17app.co/gift_2502_tw_upgrade_b_lv1-ver-1.png" },
@@ -125,7 +125,7 @@ const giftsDatabase = {
                 { level: "LV 0", name: "度假海灘風 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】插著小陽傘的鮮採冰鎮椰子汁。", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/go-prod/gift/2506_tw_levelup_e_lv0/650b1e13-9380-4078-a3fa-952a3992bcdb.png" },
                 { level: "LV 1", name: "度假海灘風 LV1", rarity: "★★☆☆☆", desc: "【升級型態】遮陽傘與沙灘躺椅，伴隨陣陣海浪聲。", reqCount: "累計送出 60 個", img: "https://cdn.17app.co/go-prod/gift/2506_tw_levelup_e_lv1/f7fbcc07-d864-40da-afcf-872fe4f85ac3.png" },
                 { level: "LV 2", name: "度假海灘風 LV2", rarity: "★★★☆☆", desc: "【活力型態】海豚跳躍與浪花朵朵，解鎖海島風情特效。", reqCount: "累計送出 140 個", img: "https://cdn.17app.co/go-prod/gift/2506_tw_levelup_e_lv2/671a9bde-7ca2-4996-bc2d-aa099d58d8e5.png" },
-                { level: "LV 3", name: "度假海灘風 LV3", rarity: "★★★★☆", desc: "【終極型態】豪華遊艇馳騁於湛藍海洋，滿屏夕陽餘暉與海鷗翱翔！", reqCount: "累計送出 300 個(MAX)", img: "https://cdn.17app.co/go-prod/gift/2506_tw_levelup_e_lv3/39edf81e-fc4b-458a-9570-bdaf9df2629f.png" }
+                { level: "LV 3", name: "度假海灘風 LV3", rarity: "★★★★☆", desc: "【終極型態】豪華遊艇馳騁於湛藍海洋，滿屏夕陽餘暉與海鷗翱翔！", reqCount: "累計送出 200 個(MAX)", img: "https://cdn.17app.co/go-prod/gift/2506_tw_levelup_e_lv3/39edf81e-fc4b-458a-9570-bdaf9df2629f.png" }
             ]
         },
         Cake: { // 十周年蛋糕 "10th Anniversary Cake"
@@ -221,11 +221,11 @@ const giftsDatabase = {
             price: 15,
             maxCoins: "約 45,000 寶寶幣",
             levels: [
-                { level: "LV 0", name: "鳳凰 LV.0", rarity: "★☆☆☆☆", desc: "【初生型態】", reqCount: "0 個 (初始解鎖)", img: "images/upgrade_gift/Phoenix/LV0.png" },
-                { level: "LV 1", name: "鳳凰 LV.1", rarity: "★☆☆☆☆", desc: "【升級型態】", reqCount: "累計送出 100 個", img: "images/upgrade_gift/Phoenix/LV1.png" },
-                { level: "LV 2", name: "鳳凰 LV.2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 500 個", img: "images/upgrade_gift/Phoenix/LV2.png" },
-                { level: "LV 3", name: "鳳凰 LV.3", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 1,500 個", img: "images/upgrade_gift/Phoenix/LV3.png" },
-                { level: "LV 4", name: "鳳凰 LV.4", rarity: "★★★★☆", desc: "【最終型態】", reqCount: "累計送出 3,000 個(MAX)", img: "images/upgrade_gift/Phoenix/LV4.png" }
+                { level: "LV 0", name: "鳳凰 LV.0", rarity: "★☆☆☆☆", desc: "【初生型態】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2407_po_phoenix_tw_lv0-ver-1.png" },
+                { level: "LV 1", name: "鳳凰 LV.1", rarity: "★☆☆☆☆", desc: "【升級型態】", reqCount: "累計送出 100 個", img: "https://cdn.17app.co/gift_2407_po_phoenix_tw_lv1-ver-1.png" },
+                { level: "LV 2", name: "鳳凰 LV.2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 500 個", img: "https://cdn.17app.co/gift_2407_po_phoenix_tw_lv2-ver-1.png" },
+                { level: "LV 3", name: "鳳凰 LV.3", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 1,500 個", img: "https://cdn.17app.co/gift_2407_po_phoenix_tw_lv3-ver-1.png" },
+                { level: "LV 4", name: "鳳凰 LV.4", rarity: "★★★★☆", desc: "【最終型態】", reqCount: "累計送出 3,000 個(MAX)", img: "https://cdn.17app.co/gift_2407_po_phoenix_tw_lv4-ver-1.png" }
             ]
         },
         Firework: { // 煙火升級禮 "fireworks"
@@ -258,10 +258,10 @@ const giftsDatabase = {
             price: 10,
             maxCoins: "5,000 寶寶幣",
             levels: [
-                { level: "LV 0", name: "神獸黑豹 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2407_jp_blackpanther_with_theives_lv3-ver-1.png" },
-                { level: "LV 1", name: "神獸黑豹 LV1", rarity: "★☆☆☆☆", desc: "【升級型態】", reqCount: "累計送出 20 個", img: "https://cdn.17app.co/gift_2407_jp_blackpanther_with_theives_lv2-ver-1.png" },
-                { level: "LV 2", name: "神獸黑豹 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 180 個", img: "https://cdn.17app.co/gift_2407_jp_blackpanther_with_theives_lv1-ver-1.png" },
-                { level: "LV 3", name: "神獸黑豹 LV3", rarity: "★★☆☆☆", desc: "【最終型態】", reqCount: "累計送出 500 個(MAX)", img: "https://cdn.17app.co/gift_2407_jp_blackpanther_with_theives_lv0-ver-1.png" }
+                { level: "LV 0", name: "神獸黑豹 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2407_jp_blackpanther_with_theives_lv0-ver-1.png" },
+                { level: "LV 1", name: "神獸黑豹 LV1", rarity: "★☆☆☆☆", desc: "【升級型態】", reqCount: "累計送出 20 個", img: "https://cdn.17app.co/gift_2407_jp_blackpanther_with_theives_lv1-ver-1.png" },
+                { level: "LV 2", name: "神獸黑豹 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 180 個", img: "https://cdn.17app.co/gift_2407_jp_blackpanther_with_theives_lv2-ver-1.png" },
+                { level: "LV 3", name: "神獸黑豹 LV3", rarity: "★★☆☆☆", desc: "【最終型態】", reqCount: "累計送出 500 個(MAX)", img: "https://cdn.17app.co/gift_2407_jp_blackpanther_with_theives_lv3-ver-1.png" }
             ]
         },
         Ghost: { // 阿飄 "ghost"
@@ -302,7 +302,7 @@ const giftsDatabase = {
         Meat: { // 肉 "meat" 
             title: "肉",
             price: 20,
-            maxCoins: "約 ??? 寶寶幣",
+            maxCoins: "約 60,000 寶寶幣",
             levels: [
                 { level: "LV 0", name: "肉 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2406_po_meat_tw_lv4-ver-1.png" },
                 { level: "LV 1", name: "肉 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 100 個", img: "https://cdn.17app.co/gift_2406_po_meat_tw_lv3-ver-1.png" },
@@ -342,7 +342,7 @@ const giftsDatabase = {
                 { level: "LV 0", name: "北鼻鯊嘟嘟嘟 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2407_tw_shark_a_lv_0-ver-1.png" },
                 { level: "LV 1", name: "北鼻鯊嘟嘟嘟 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 30 個", img: "https://cdn.17app.co/gift_2407_tw_shark_a_lv_1-ver-1.png" },
                 { level: "LV 2", name: "北鼻鯊嘟嘟嘟 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 110 個", img: "https://cdn.17app.co/gift_2407_tw_shark_a_lv_2-ver-1.png" },
-                { level: "LV 3", name: "北鼻鯊嘟嘟嘟 LV3", rarity: "★★★★☆", desc: "【最終型態】", reqCount: "累計送出 270 個", img: "https://cdn.17app.co/gift_2407_tw_shark_a_lv_3-ver-1.png" }
+                { level: "LV 3", name: "北鼻鯊嘟嘟嘟 LV3", rarity: "★★★★☆", desc: "【最終型態】", reqCount: "累計送出 270 個(MAX)", img: "https://cdn.17app.co/gift_2407_tw_shark_a_lv_3-ver-1.png" }
             ]
         },
         Butterfly: { // 蝴蝶 "Butterfly"
@@ -469,10 +469,10 @@ const giftsDatabase = {
             price: 200,
             maxCoins: "約 54,000 寶寶幣",
             levels: [
-                { level: "LV 0", name: "卡哇伊河馬 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2308_tw_pig_lv_0-ver-1.png" },
-                { level: "LV 1", name: "卡哇伊河馬 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 30 個", img: "https://cdn.17app.co/gift_2308_tw_pig_lv_1-ver-1.png" },
-				{ level: "LV 1", name: "卡哇伊河馬 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 110 個", img: "https://cdn.17app.co/gift_2308_tw_pig_lv_2-ver-1.png" },
-				{ level: "LV 1", name: "卡哇伊河馬 LV1", rarity: "★★☆☆☆", desc: "【最終型態】", reqCount: "累計送出 270 個(MAX)", img: "https://cdn.17app.co/gift_2308_tw_pig_lv_3-ver-1.png" }
+                { level: "LV 0", name: "卡哇伊河馬 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2209_tw_hippo_lv_00-ver-1.png" },
+                { level: "LV 1", name: "卡哇伊河馬 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 30 個", img: "https://cdn.17app.co/gift_2209_tw_hippo_lv_01-ver-1.png" },
+				{ level: "LV 2", name: "卡哇伊河馬 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 110 個", img: "https://cdn.17app.co/gift_2209_tw_hippo_lv_02-ver-1.png" },
+				{ level: "LV 3", name: "卡哇伊河馬 LV3", rarity: "★★★★☆", desc: "【最終型態】", reqCount: "累計送出 270 個(MAX)", img: "https://cdn.17app.co/gift_2209_tw_hippo_lv_03-ver-2.png" }
             ]
         },		
         Corgi: { // 萌寵柯基 "Corgi"
@@ -480,7 +480,7 @@ const giftsDatabase = {
             price: 200,
             maxCoins: "約 54,000 寶寶幣",
             levels: [
-                { level: "LV 0", name: "萌寵柯基 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2205_tw_corgi_lv_0-ver-0.png" },
+                { level: "LV 0", name: "萌寵柯基 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2205_tw_corgi_lv_0-ver-1.png" },
                 { level: "LV 1", name: "萌寵柯基 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 30 個", img: "https://cdn.17app.co/gift_2205_tw_corgi_lv_1-ver-1.png" },
                 { level: "LV 2", name: "萌寵柯基 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 110 個", img: "https://cdn.17app.co/gift_2205_tw_corgi_lv_2-ver-1.png" },
                 { level: "LV 3", name: "萌寵柯基 LV3", rarity: "★★★★☆", desc: "【最終型態】", reqCount: "累計送出 270 個(MAX)", img: "https://cdn.17app.co/gift_2205_tw_corgi_lv_3-ver-2.png" }
@@ -519,17 +519,17 @@ const giftsDatabase = {
                 { level: "LV 3", name: "你是我的巧克力 LV3", rarity: "★★★★☆", desc: "【最終型態】", reqCount: "累計送出 1,800 個(MAX)", img: "https://cdn.17app.co/gift_gift_chocolate_lv3-ver-2.png" }
             ]
         },
-		Three_Tailed_Fox: { // 三尾狐狸
+		Three_Tailed_Fox: { // 三尾狐狸 "3 Tailed Fox"
             title: "三尾狐狸",
             price: 149,
-            maxCoins: "約 ??? 寶寶幣",
+            maxCoins: "約 113,985 寶寶幣",
             levels: [
-                { level: "LV 0", name: "三尾狐狸 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "images/upgrade_gift/Three_Tailed_Fox/LV0.png" },
-                { level: "LV 1", name: "三尾狐狸 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 15 個", img: "images/upgrade_gift/Three_Tailed_Fox/LV1.png" },
-                { level: "LV 2", name: "三尾狐狸 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 65 個", img: "images/upgrade_gift/Three_Tailed_Fox/LV2.png" },
-                { level: "LV 3", name: "三尾狐狸 LV3", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 165 個", img: "images/upgrade_gift/Three_Tailed_Fox/LV3.png" },
-                { level: "LV 4", name: "三尾狐狸 LV4", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 365 個", img: "images/upgrade_gift/Three_Tailed_Fox/LV4.png" },
-                { level: "LV 5", name: "三尾狐狸 LV5", rarity: "★★★★☆", desc: "【升級型態】", reqCount: "累計送出 765 個(MAX)", img: "images/upgrade_gift/Three_Tailed_Fox/LV5.png" }
+                { level: "LV 0", name: "三尾狐狸 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_level_up_gift_3_tailed_0-ver-2.png" },
+                { level: "LV 1", name: "三尾狐狸 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 15 個", img: "https://cdn.17app.co/gift_level_up_gift_3_tailed_1-ver-2.png" },
+                { level: "LV 2", name: "三尾狐狸 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 65 個", img: "https://cdn.17app.co/gift_level_up_gift_3_tailed_2-ver-1.png" },
+                { level: "LV 3", name: "三尾狐狸 LV3", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 165 個", img: "https://cdn.17app.co/gift_level_up_gift_3_tailed_3-ver-2.png" },
+                { level: "LV 4", name: "三尾狐狸 LV4", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 365 個", img: "https://cdn.17app.co/gift_level_up_gift_3_tailed_4-ver-1.png" },
+                { level: "LV 5", name: "三尾狐狸 LV5", rarity: "★★★★☆", desc: "【升級型態】", reqCount: "累計送出 765 個(MAX)", img: "https://cdn.17app.co/gift_level_up_gift_3_tailed_5-ver-1.png" }
             ]
         },
 		Duck: { // 17小鴨 "17 Duck"
@@ -569,13 +569,15 @@ const giftsDatabase = {
                                 { level: "LV 3", name: "舞龍舞獅 LV3", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 1,015 個(MAX)", img: "images/upgrade_gift/Dragon_and_Lion_Dances/LV2.png" }
             ]
         },
-		Ms_Leti: { // Ms.Leti
+		Ms_Leti: { // Ms.Leti "Ms. Leti"
             title: "Ms.Leti",
             price: 250,
-            maxCoins: "約 ??? 寶寶幣",
+            maxCoins: "約 55,000 寶寶幣",
             levels: [
-                { level: "LV 0", name: "Ms.Leti LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "images/upgrade_gift/Ms_Leti/LV0.png" },
-                { level: "LV 1", name: "Ms.Leti LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 50 個", img: "images/upgrade_gift/Ms_Leti/LV1.png" }
+                { level: "LV 0", name: "Ms.Leti LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2312_tw_lo_bestia_msleti_0-ver-1.png" },
+                { level: "LV 1", name: "Ms.Leti LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 50 個", img: "https://cdn.17app.co/gift_2312_tw_lo_bestia_msleti_1-ver-1.png" },
+                { level: "LV 2", name: "Ms.Leti LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 120 個", img: "https://cdn.17app.co/gift_2312_tw_lo_bestia_msleti_2-ver-1.png" },
+                { level: "LV 3", name: "Ms.Leti LV3", rarity: "★★★★☆", desc: "【最終型態】", reqCount: "累計送出 220 個(MAX)", img: "https://cdn.17app.co/gift_2312_tw_lo_bestia_msleti_3-ver-1.png" }
             ]
         },
 		Magical_Fireworks: { // 魔幻煙火 "Magic Fireworks"
@@ -583,14 +585,14 @@ const giftsDatabase = {
             price: 350,
             maxCoins: "約 360,500 寶寶幣",
             levels: [
-                { level: "LV 0", name: "魔幻煙火 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "images/upgrade_gift/Magical_Fireworks/LV0.png" },
-                { level: "LV 1", name: "魔幻煙火 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 30 個", img: "images/upgrade_gift/Magical_Fireworks/LV1.png" },
-                { level: "LV 2", name: "魔幻煙火 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 230 個", img: "images/upgrade_gift/Magical_Fireworks/LV2.png" },
-                { level: "LV 3", name: "魔幻煙火 LV3", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 230 個", img: "images/upgrade_gift/Magical_Fireworks/LV2.png" },
-                { level: "LV 4", name: "魔幻煙火 LV4", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 1,030 個(MAX)", img: "images/upgrade_gift/Magical_Fireworks/LV2.png" }
+                { level: "LV 0", name: "魔幻煙火 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2023_ops_fireworks_0-ver-1.png" },
+                { level: "LV 1", name: "魔幻煙火 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 30 個", img: "https://cdn.17app.co/gift_2023_ops_fireworks_1-ver-1.png" },
+                { level: "LV 2", name: "魔幻煙火 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 230 個", img: "https://cdn.17app.co/gift_2023_ops_fireworks_2-ver-1.png" },
+                { level: "LV 3", name: "魔幻煙火 LV3", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 230 個", img: "https://cdn.17app.co/gift_2023_ops_fireworks_3-ver-1.png" },
+                { level: "LV 4", name: "魔幻煙火 LV4", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 1,030 個(MAX)", img: "https://cdn.17app.co/gift_2023_ops_fireworks_4-ver-3.png" }
             ]
         },
-		Love_Wishing_Well: { // 愛情許願池
+		Love_Wishing_Well: { // 愛情許願池 "wishing fountain of love"
             title: "愛情許願池",
             price: 50000,
             maxCoins: "約 30,000,000 寶寶幣",
@@ -600,45 +602,50 @@ const giftsDatabase = {
                 { level: "LV 2", name: "愛情許願池 LV2", rarity: "★★★★★", desc: "【最終型態】您的財富正在起飛！", reqCount: "累計送出 600 個(MAX)", img: "https://cdn.17app.co/gift_2001_tw_valentine_l-ver-1.png" }
             ]
         },
-		Dont_Eat_Bunny: { // 不可以吃兔兔
+		Dont_Eat_Bunny: { // 不可以吃兔兔 "Don't Eat Rabbit"
             title: "不可以吃兔兔",
             price: 200,
-            maxCoins: "約 ??? 寶寶幣",
+            maxCoins: "約 54,000 寶寶幣",
             levels: [
-                { level: "LV 0", name: "不可以吃兔兔 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "images/upgrade_gift/Dont_Eat_Bunny/LV0.png" },
-                { level: "LV 1", name: "不可以吃兔兔 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 30 個", img: "images/upgrade_gift/Dont_Eat_Bunny/LV1.png" },
-				{ level: "LV 2", name: "不可以吃兔兔 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 100 個", img: "images/upgrade_gift/Dont_Eat_Bunny/LV2.png" },
-				{ level: "LV 3", name: "不可以吃兔兔 LV3", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 270 個", img: "images/upgrade_gift/Dont_Eat_Bunny/LV3.png" }
+                { level: "LV 0", name: "不可以吃兔兔 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2302_tw_diary_lv_0-ver-1.png" },
+                { level: "LV 1", name: "不可以吃兔兔 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 30 個", img: "https://cdn.17app.co/gift_2302_tw_diary_lv_1-ver-2.png" },
+				{ level: "LV 2", name: "不可以吃兔兔 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 100 個", img: "https://cdn.17app.co/gift_2302_tw_diary_lv_2-ver-1.png" },
+				{ level: "LV 3", name: "不可以吃兔兔 LV3", rarity: "★★★☆☆", desc: "【最終型態】", reqCount: "累計送出 270 個(MAX)", img: "https://cdn.17app.co/gift_2302_tw_diary_lv_3-ver-1.png" }
             ]
         },
-		Mermaid: { // 美人魚
+		Mermaid: { // 美人魚 "Mermaid"
             title: "美人魚",
             price: 700,
-            maxCoins: "約 ??? 寶寶幣",
+            maxCoins: "約 469,000 寶寶幣",
             levels: [
-                { level: "LV 0", name: "美人魚 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】很高門檻的起點！", reqCount: "0 個 (初始解鎖)", img: "images/upgrade_gift/Mermaid/LV0.png" },
-                { level: "LV 1", name: "美人魚 LV1", rarity: "★★☆☆☆", desc: "【升級型態】您的財富正在起飛！", reqCount: "累計送出 20 個", img: "images/upgrade_gift/Mermaid/LV1.png" }
+                { level: "LV 0", name: "美人魚 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2209_po_mermaid_00-ver-1.png" },
+                { level: "LV 1", name: "美人魚 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 20 個", img: "https://cdn.17app.co/gift_2209_po_mermaid_01-ver-1.png" },
+                { level: "LV 2", name: "美人魚 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 70 個", img: "https://cdn.17app.co/gift_2209_po_mermaid_02-ver-1.png" },
+                { level: "LV 3", name: "美人魚 LV3", rarity: "★★★★☆", desc: "【升級型態】", reqCount: "累計送出 270 個", img: "https://cdn.17app.co/gift_2209_po_mermaid_03-ver-1.png" },
+                { level: "LV 4", name: "美人魚 LV4", rarity: "★★★★★", desc: "【最終型態】", reqCount: "累計送出 670 個(MAX)", img: "https://cdn.17app.co/gift_2209_po_mermaid_04-ver-1.png" }
             ]
         },
-		Dreamy_Unicorn: { // 夢幻獨角獸
+		Dreamy_Unicorn: { // 夢幻獨角獸 "Unicorn"
             title: "夢幻獨角獸",
             price: 700,
-            maxCoins: "約 ??? 寶寶幣",
+            maxCoins: "約 511,000 寶寶幣",
             levels: [
-                { level: "LV 0", name: "夢幻獨角獸 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "images/upgrade_gift/Dreamy_Unicorn/LV0.png" },
-                { level: "LV 1", name: "夢幻獨角獸 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 30 個", img: "images/upgrade_gift/Dreamy_Unicorn/LV1.png" },
-                { level: "LV 2", name: "夢幻獨角獸 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 130 個", img: "images/upgrade_gift/Dreamy_Unicorn/LV2.png" }
+                { level: "LV 0", name: "夢幻獨角獸 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2206_unicorn_ops_0-ver-1.png" },
+                { level: "LV 1", name: "夢幻獨角獸 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 30 個", img: "https://cdn.17app.co/gift_2206_unicorn_ops_1-ver-1.png" },
+                { level: "LV 2", name: "夢幻獨角獸 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 130 個", img: "https://cdn.17app.co/gift_2206_unicorn_ops_2-ver-1.png" },
+                { level: "LV 3", name: "夢幻獨角獸 LV3", rarity: "★★★★☆", desc: "【升級型態】", reqCount: "累計送出 330 個", img: "https://cdn.17app.co/gift_2206_unicorn_ops_3-ver-1.png" },
+                { level: "LV 4", name: "夢幻獨角獸 LV4", rarity: "★★★★★", desc: "【最終型態】", reqCount: "累計送出 730 個(MAX)", img: "https://cdn.17app.co/gift_2206_unicorn_ops_4-ver-1.png" }
             ]
         },
-		Bunny_Adorable: { // 兔兔惹人愛
+		Bunny_Adorable: { // 兔兔惹人愛 "Fluffy Love"
             title: "兔兔惹人愛",
             price: 250,
-            maxCoins: "約 ??? 寶寶幣",
+            maxCoins: "約 8,750 寶寶幣",
             levels: [
-                { level: "LV 0", name: "兔兔惹人愛 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "images/upgrade_gift/Bunny_Adorable/LV0.png" },
-                { level: "LV 1", name: "兔兔惹人愛 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 10 個", img: "images/upgrade_gift/Bunny_Adorable/LV1.png" },
-				{ level: "LV 2", name: "兔兔惹人愛 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 ?? 個", img: "images/upgrade_gift/Bunny_Adorable/LV2.png" },
-				{ level: "LV 3", name: "兔兔惹人愛 LV3", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 ?? 個", img: "images/upgrade_gift/Bunny_Adorable/LV3.png" }
+                { level: "LV 0", name: "兔兔惹人愛 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2204_easterbunny_lv0-ver-1.png" },
+                { level: "LV 1", name: "兔兔惹人愛 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 10 個", img: "https://cdn.17app.co/gift_2204_easterbunny_lv1-ver-1.png" },
+				{ level: "LV 2", name: "兔兔惹人愛 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 20 個", img: "https://cdn.17app.co/gift_2204_easterbunny_lv2-ver-1.png" },
+				{ level: "LV 3", name: "兔兔惹人愛 LV3", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 35 個(MAX)", img: "https://cdn.17app.co/gift_2204_easterbunny_lv3-ver-1.png" }
             ]
         },
 		Nine_Tailed_Fox_Sakura: { // 九尾狐(櫻)
@@ -708,7 +715,7 @@ const giftsDatabase = {
 				{ level: "LV 4", name: "白澤 LV4", rarity: "★★★★★", desc: "【最終型態】", reqCount: "累計送出 600 個", img: "https://cdn.17app.co/gift_2021_whitedeer_lv4-ver-2.png" }
             ]
         },
-		Mike: { // 麥克
+		Mike: { // 麥克 "Mike"
             title: "麥克",
             price: 300,
             maxCoins: "約 ??? 寶寶幣",
