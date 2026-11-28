@@ -35,31 +35,31 @@ const giftsDatabase = {
 	    Dream_Ankylosaurus: { // 夢幻甲龍
             title: "夢幻甲龍",
             price: 100,
-            maxCoins: "約 50,000 寶寶幣",
+            maxCoins: "約 49,900 寶寶幣",
             levels: [
-                { level: "LV 0", name: "夢幻甲龍 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "images/upgrade_gift/Dream_Ankylosaurus/LV0.png" },
-                { level: "LV 1", name: "夢幻甲龍 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 100 個", img: "images/upgrade_gift/Dream_Ankylosaurus/LV1.png" },
-                { level: "LV 2", name: "夢幻甲龍 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 500 個", img: "images/upgrade_gift/Dream_Ankylosaurus/LV2.png" }
+                { level: "LV 0", name: "夢幻甲龍 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/go-prod/gift/2611_tw_dinasour_g_lv0/e5d5dca5-39b2-4cb8-9074-dc3d0506bf35.png" },
+                { level: "LV 1", name: "夢幻甲龍 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 100 個", img: "https://cdn.17app.co/go-prod/gift/2611_tw_dinasour_g_lv1/c5456b49-b39c-4d52-8034-36f112de560f.png" },
+                { level: "LV 2", name: "夢幻甲龍 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 499 個", img: "https://cdn.17app.co/go-prod/gift/2611_tw_dinasour_g_lv2/1d38daec-0faa-487d-ac22-b9126740edc1.png" }
             ]
         },
 		Dream_Pterosaur: { // 夢幻翼龍
             title: "夢幻翼龍",
             price: 100,
-            maxCoins: "約 50,000 寶寶幣",
+            maxCoins: "約 49,900 寶寶幣",
             levels: [
-                { level: "LV 0", name: "夢幻翼龍 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "images/upgrade_gift/Dream_Pterosaur/LV0.png" },
-                { level: "LV 1", name: "夢幻翼龍 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 100 個", img: "images/upgrade_gift/Dream_Pterosaur/LV1.png" },
-                { level: "LV 2", name: "夢幻翼龍 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 500 個", img: "images/upgrade_gift/Dream_Pterosaur/LV2.png" }
+                { level: "LV 0", name: "夢幻翼龍 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/go-prod/gift/2611_tw_dinasour_f_lv0/f6e9c87f-0e59-46fa-9913-39ea005dd5d6.png" },
+                { level: "LV 1", name: "夢幻翼龍 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 100 個", img: "https://cdn.17app.co/go-prod/gift/2611_tw_dinasour_f_lv1/b1f4f0b0-a3c7-45cd-8b69-215d51208ef1.png" },
+                { level: "LV 2", name: "夢幻翼龍 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 500 個", img: "https://cdn.17app.co/go-prod/gift/2611_tw_dinasour_f_lv2/ce998527-5229-4c48-9135-cd95caa05d2f.png" }
             ]
         },
 		Dream_Thunder_Dragon: { // 夢幻雷龍
             title: "夢幻雷龍",
             price: 100,
-            maxCoins: "約 50,000 寶寶幣",
+            maxCoins: "約 49,900 寶寶幣",
             levels: [
-                { level: "LV 0", name: "夢幻雷龍 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "images/upgrade_gift/Dream_Thunder_Dragon/LV0.png" },
-                { level: "LV 1", name: "夢幻雷龍 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 100 個", img: "images/upgrade_gift/Dream_Thunder_Dragon/LV1.png" },
-                { level: "LV 2", name: "夢幻雷龍 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 500 個", img: "images/upgrade_gift/Dream_Thunder_Dragon/LV2.png" }
+                { level: "LV 0", name: "夢幻雷龍 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/go-prod/gift/2611_tw_dinasour_e_lv0/47761f19-8709-4192-83ab-51ff484d0e71.png" },
+                { level: "LV 1", name: "夢幻雷龍 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 100 個", img: "https://cdn.17app.co/go-prod/gift/2611_tw_dinasour_e_lv1/39940749-cbb1-4a5d-ad55-1c65dc3d5bd4.png" },
+                { level: "LV 2", name: "夢幻雷龍 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 500 個", img: "https://cdn.17app.co/go-prod/gift/2611_tw_dinasour_e_lv2/e3194f43-fb20-49d6-b573-f776f88c79e9.png" }
             ]
         },
         LoveYouMost: { // 堡證最愛你
