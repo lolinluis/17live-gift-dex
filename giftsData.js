@@ -139,7 +139,7 @@ const giftsDatabase = {
                 { level: "LV 3", name: "十週年蛋糕(三層)", rarity: "★★☆☆☆", desc: "【基礎起點】三層草莓小蛋糕，伴隨微弱星光粒子。", reqCount: "累計送出 200 個", img: "https://cdn.17app.co/go-prod/gift/2506_tw_upgrade_cake_lv3/a5a7b651-5ce8-456e-a4e3-2b4b9acece76.png" },
                 { level: "LV 4", name: "十週年蛋糕(四層)", rarity: "★★☆☆☆", desc: "【基礎起點】四層草莓小蛋糕，伴隨微弱星光粒子。", reqCount: "累計送出 300 個", img: "https://cdn.17app.co/go-prod/gift/2506_tw_upgrade_cake_lv4/3a30ceef-1238-4f37-9dfd-c7870722a516.png" },
                 { level: "LV 5", name: "十週年蛋糕(五層)", rarity: "★★☆☆☆", desc: "【初級升級】五層奶油蛋糕", reqCount: "累計送出 500 個", img: "https://cdn.17app.co/go-prod/gift/2506_tw_upgrade_cake_lv5/f2796047-27d5-4ade-a77b-f10181c75892.png" },
-                { level: "LV 6", name: "十週年蛋糕(六層)", rarity: "★★☆☆☆", desc: "【璀璨特效】六層宴會蛋糕", reqCount: "累計送出 1,00 個", img: "https://cdn.17app.co/go-prod/gift/2506_tw_upgrade_cake_lv6/a7f55074-78a2-4298-82ea-4079ba3b5389.png" },
+                { level: "LV 6", name: "十週年蛋糕(六層)", rarity: "★★☆☆☆", desc: "【璀璨特效】六層宴會蛋糕", reqCount: "累計送出 1,000 個", img: "https://cdn.17app.co/go-prod/gift/2506_tw_upgrade_cake_lv6/a7f55074-78a2-4298-82ea-4079ba3b5389.png" },
                 { level: "LV 7", name: "十週年蛋糕(七層)", rarity: "★★★☆☆", desc: "【璀璨特效】七層宴會蛋糕", reqCount: "累計送出 2,000 個", img: "https://cdn.17app.co/go-prod/gift/2506_tw_upgrade_cake_lv7/f7102b53-fd13-4df4-b999-4094215602b4.png" },
                 { level: "LV 8", name: "十週年蛋糕(八層)", rarity: "★★★☆☆", desc: "【璀璨特效】八層宴會蛋糕", reqCount: "累計送出 3,000 個", img: "https://cdn.17app.co/go-prod/gift/2506_tw_upgrade_cake_lv8/d30d25f3-242a-4491-a0d0-99c26a18d69a.png" },
                 { level: "LV 9", name: "十週年蛋糕(九層)", rarity: "★★★☆☆", desc: "【璀璨特效】九層宴會蛋糕", reqCount: "累計送出 4,000 個", img: "https://cdn.17app.co/go-prod/gift/2506_tw_upgrade_cake_lv9/4d150f47-dc34-46b4-9fcf-1b5137608f34.png" },
@@ -183,14 +183,14 @@ const giftsDatabase = {
         Bento: { // 便當 "Bento"
             title: "便當",
             price: 20,
-            maxCoins: "約 30,000 寶寶幣",
+            maxCoins: "約 80,000 寶寶幣",
             levels: [
                 { level: "LV 0", name: "便當 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2407_po_bento_tw_lv0-ver-1.png" },
                 { level: "LV 1", name: "便當 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 100 個", img: "https://cdn.17app.co/gift_2407_po_bento_tw_lv1-ver-1.png" },
                 { level: "LV 2", name: "便當 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 500 個", img: "https://cdn.17app.co/gift_2407_po_bento_tw_lv2-ver-1.png" },
-				{ level: "LV 3", name: "便當 LV3", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 500 個", img: "https://cdn.17app.co/gift_2407_po_bento_tw_lv3-ver-1.png" },
-				{ level: "LV 4", name: "便當 LV4", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 500 個", img: "https://cdn.17app.co/gift_2407_po_bento_tw_lv4-ver-1.png" },
-                { level: "LV 5", name: "便當 LV5", rarity: "★★★★☆", desc: "【最終型態】", reqCount: "累計送出 1500 個(MAX)", img: "https://cdn.17app.co/gift_2407_po_bento_tw_lv5-ver-1.png" }
+				{ level: "LV 3", name: "便當 LV3", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 1,500 個", img: "https://cdn.17app.co/gift_2407_po_bento_tw_lv3-ver-1.png" },
+				{ level: "LV 4", name: "便當 LV4", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 2,500 個", img: "https://cdn.17app.co/gift_2407_po_bento_tw_lv4-ver-1.png" },
+                { level: "LV 5", name: "便當 LV5", rarity: "★★★★☆", desc: "【最終型態】", reqCount: "累計送出 4,000 個(MAX)", img: "https://cdn.17app.co/gift_2407_po_bento_tw_lv5-ver-1.png" }
             ]
         },
         Medieval: { // 中世紀 "Middle Ages"
@@ -304,11 +304,11 @@ const giftsDatabase = {
             price: 20,
             maxCoins: "約 60,000 寶寶幣",
             levels: [
-                { level: "LV 0", name: "肉 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2406_po_meat_tw_lv4-ver-1.png" },
-                { level: "LV 1", name: "肉 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 100 個", img: "https://cdn.17app.co/gift_2406_po_meat_tw_lv3-ver-1.png" },
+                { level: "LV 0", name: "肉 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2406_po_meat_tw_lv0-ver-1.png" },
+                { level: "LV 1", name: "肉 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 100 個", img: "https://cdn.17app.co/gift_2406_po_meat_tw_lv1-ver-1.png" },
                 { level: "LV 2", name: "肉 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 500 個", img: "https://cdn.17app.co/gift_2406_po_meat_tw_lv2-ver-1.png" },
-				{ level: "LV 3", name: "肉 LV3", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 1,500 個", img: "https://cdn.17app.co/gift_2406_po_meat_tw_lv1-ver-1.png" },
-                { level: "LV 4", name: "肉 LV4", rarity: "★★★★☆", desc: "【最終型態】", reqCount: "累計送出 3,000 個(MAX)", img: "https://cdn.17app.co/gift_2406_po_meat_tw_lv0-ver-1.png" }
+				{ level: "LV 3", name: "肉 LV3", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 1,500 個", img: "https://cdn.17app.co/gift_2406_po_meat_tw_lv3-ver-1.png" },
+                { level: "LV 4", name: "肉 LV4", rarity: "★★★★☆", desc: "【最終型態】", reqCount: "累計送出 3,000 個(MAX)", img: "https://cdn.17app.co/gift_2406_po_meat_tw_lv4-ver-1.png" }
             ]
         },
         Icecream: { // 冰淇淋 "ice cream"
@@ -402,9 +402,9 @@ const giftsDatabase = {
             levels: [
                 { level: "LV 0", name: "噴火龍 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2303_po_dragon_00-ver-1.png" },
                 { level: "LV 1", name: "噴火龍 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 30 個", img: "https://cdn.17app.co/gift_2303_po_dragon_01-ver-1.png" },
-				{ level: "LV 2", name: "噴火龍 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 130 個", img: "https://cdn.17app.co/gift_2303_po_dragon_02-ver-1.png" },
-                { level: "LV 2", name: "噴火龍 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 330 個", img: "https://cdn.17app.co/gift_2303_po_dragon_03-ver-1.png" },
-                { level: "LV 3", name: "噴火龍 LV3", rarity: "★★☆☆☆", desc: "【最終型態】", reqCount: "累計送出 730 個(MAX)", img: "https://cdn.17app.co/gift_2303_po_dragon_04-ver-1.png" }
+				{ level: "LV 2", name: "噴火龍 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 130 個", img: "https://cdn.17app.co/gift_2303_po_dragon_02-ver-1.png" },
+                { level: "LV 3", name: "噴火龍 LV3", rarity: "★★★★☆", desc: "【升級型態】", reqCount: "累計送出 330 個", img: "https://cdn.17app.co/gift_2303_po_dragon_03-ver-1.png" },
+                { level: "LV 4", name: "噴火龍 LV4", rarity: "★★★★★", desc: "【最終型態】", reqCount: "累計送出 730 個(MAX)", img: "https://cdn.17app.co/gift_2303_po_dragon_04-ver-1.png" }
             ]
         },	
         Qilin: { // 麒麟 "Golden Lion"
@@ -453,7 +453,7 @@ const giftsDatabase = {
 				{ level: "LV 3", name: "最幸福小鹿 LV3", rarity: "★★★☆☆", desc: "【最終型態】", reqCount: "累計送出 270 個(MAX)", img: "https://cdn.17app.co/gift_2311_tw_deer_lv_3-ver-1.png" }
             ]
         },
-		Piggy: { // 最幸福小豬 "My happiest piggy"
+	Piggy: { // 最幸福小豬 "My happiest piggy"
             title: "最幸福小豬",
             price: 200,
             maxCoins: "約 54,000 寶寶幣",
@@ -589,7 +589,7 @@ const giftsDatabase = {
                 { level: "LV 0", name: "魔幻煙火 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2023_ops_fireworks_0-ver-1.png" },
                 { level: "LV 1", name: "魔幻煙火 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 30 個", img: "https://cdn.17app.co/gift_2023_ops_fireworks_1-ver-1.png" },
                 { level: "LV 2", name: "魔幻煙火 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 230 個", img: "https://cdn.17app.co/gift_2023_ops_fireworks_2-ver-1.png" },
-                { level: "LV 3", name: "魔幻煙火 LV3", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 230 個", img: "https://cdn.17app.co/gift_2023_ops_fireworks_3-ver-1.png" },
+                { level: "LV 3", name: "魔幻煙火 LV3", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 530 個", img: "https://cdn.17app.co/gift_2023_ops_fireworks_3-ver-1.png" },
                 { level: "LV 4", name: "魔幻煙火 LV4", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 1,030 個(MAX)", img: "https://cdn.17app.co/gift_2023_ops_fireworks_4-ver-3.png" }
             ]
         },
@@ -718,7 +718,7 @@ const giftsDatabase = {
                 { level: "LV 1", name: "白澤 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 30 個", img: "https://cdn.17app.co/gift_2021_whitedeer_lv1-ver-2.png" },
 				{ level: "LV 2", name: "白澤 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 120 個", img: "https://cdn.17app.co/gift_2021_whitedeer_lv2-ver-2.png" },
 				{ level: "LV 3", name: "白澤 LV3", rarity: "★★★★☆", desc: "【升級型態】", reqCount: "累計送出 280 個", img: "https://cdn.17app.co/gift_2021_whitedeer_lv3-ver-2.png" },
-				{ level: "LV 4", name: "白澤 LV4", rarity: "★★★★★", desc: "【最終型態】", reqCount: "累計送出 600 個", img: "https://cdn.17app.co/gift_2021_whitedeer_lv4-ver-2.png" }
+				{ level: "LV 4", name: "白澤 LV4", rarity: "★★★★★", desc: "【最終型態】", reqCount: "累計送出 600 個(MAX)", img: "https://cdn.17app.co/gift_2021_whitedeer_lv4-ver-2.png" }
             ]
         },
 		Mike: { // 麥克 "Mike"
@@ -819,9 +819,9 @@ const giftsDatabase = {
             levels: [
                 { level: "LV 0", name: "尼斯湖水怪 LV0", rarity: "★☆☆☆☆", desc: "【基礎起點】", reqCount: "0 個 (初始解鎖)", img: "https://cdn.17app.co/gift_2023_ops_nessie_0-ver-1.png" },
                 { level: "LV 1", name: "尼斯湖水怪 LV1", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 30 個", img: "https://cdn.17app.co/gift_2023_ops_nessie_1-ver-1.png" },
-				{ level: "LV 2", name: "尼斯湖水怪 LV2", rarity: "★★☆☆☆", desc: "【升級型態】", reqCount: "累計送出 230 個", img: "https://cdn.17app.co/gift_2023_ops_nessie_2-ver-1.png" },
-				{ level: "LV 3", name: "尼斯湖水怪 LV3", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 530 個", img: "https://cdn.17app.co/gift_2023_ops_nessie_3-ver-1.png" },
-				{ level: "LV 3", name: "尼斯湖水怪 LV3", rarity: "★★★☆☆", desc: "【最終型態】", reqCount: "累計送出 1,030 個(MAX)", img: "https://cdn.17app.co/gift_2023_ops_nessie_4-ver-1.png" }
+				{ level: "LV 2", name: "尼斯湖水怪 LV2", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 230 個", img: "https://cdn.17app.co/gift_2023_ops_nessie_2-ver-1.png" },
+				{ level: "LV 3", name: "尼斯湖水怪 LV3", rarity: "★★★★☆", desc: "【升級型態】", reqCount: "累計送出 530 個", img: "https://cdn.17app.co/gift_2023_ops_nessie_3-ver-1.png" },
+				{ level: "LV 4", name: "尼斯湖水怪 LV4", rarity: "★★★★★", desc: "【最終型態】", reqCount: "累計送出 1,030 個(MAX)", img: "https://cdn.17app.co/gift_2023_ops_nessie_4-ver-1.png" }
             ]
         },		
         Crown: { // 鑽石皇冠 "Diamond Crown"
@@ -842,7 +842,7 @@ const giftsDatabase = {
                 { level: "LV 10", name: "鑽石皇冠 LV10", rarity: "★★★★☆", desc: "【豪華滿級】", reqCount: "累計送出 6,000 個(MAX)", img: "https://cdn.17app.co/go-prod/gift/2511_tw_superstar_b_lv10/d3219c61-038d-48f6-8434-0f37057ea41e.png" }
             ]
         },
-        Larva_Cake: { // 熔岩蛋糕 "Lava Cake"
+        Lava_Cake: { // 熔岩蛋糕 "Lava Cake"
             title: "熔岩蛋糕",
             price: 30,
             maxCoins: "約 90,000 寶寶幣",
@@ -853,7 +853,7 @@ const giftsDatabase = {
 				{ level: "LV 3", name: "熔岩蛋糕 LV3", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 1,499 個", img: "https://cdn.17app.co/go-prod/gift/2512_tw_cake_a_v3/71030cb8-457f-4b74-b9fd-22550a7083b8.png" },
 				{ level: "LV 4", name: "熔岩蛋糕 LV4", rarity: "★★★☆☆", desc: "【升級型態】", reqCount: "累計送出 1,999 個", img: "https://cdn.17app.co/go-prod/gift/2512_tw_cake_a_v4/47ad5b70-2302-4f56-a92c-a657db0bc9db.png" },
 				{ level: "LV 5", name: "熔岩蛋糕 LV5", rarity: "★★★★☆", desc: "【升級型態】", reqCount: "累計送出 2,499 個", img: "https://cdn.17app.co/go-prod/gift/2512_tw_cake_a_v5/4bf72717-82be-43b2-8ea0-dd4c633e1b2e.png" },
-				{ level: "LV 6", name: "熔岩蛋糕 LV6", rarity: "★★★★★", desc: "【升級型態】", reqCount: "累計送出 3,000 個", img: "https://cdn.17app.co/go-prod/gift/2512_tw_cake_a_v6/8d65f5c4-6d2e-4f62-8a01-5924124d9f03.png" }
+				{ level: "LV 6", name: "熔岩蛋糕 LV6", rarity: "★★★★★", desc: "【升級型態】", reqCount: "累計送出 3,000 個(MAX)", img: "https://cdn.17app.co/go-prod/gift/2512_tw_cake_a_v6/8d65f5c4-6d2e-4f62-8a01-5924124d9f03.png" }
             ]
         }
 };
