@@ -453,7 +453,7 @@ const giftsDatabase = {
 				{ level: "LV 3", name: "最幸福小鹿 LV3", rarity: "★★★☆☆", desc: "【最終型態】", reqCount: "累計送出 270 個(MAX)", img: "https://cdn.17app.co/gift_2311_tw_deer_lv_3-ver-1.png" }
             ]
         },
-	Piggy: { // 最幸福小豬 "My happiest piggy"
+		Piggy: { // 最幸福小豬 "My happiest piggy"
             title: "最幸福小豬",
             price: 200,
             maxCoins: "約 54,000 寶寶幣",
