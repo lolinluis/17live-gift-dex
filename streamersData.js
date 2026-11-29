@@ -15,14 +15,14 @@ const streamersDatabase = [
         name: "小兔寶寶🐰",
         zodiac: "雙魚座",
         url: "https://17.live/s/u/3fb7b701-aea3-40eb-ac86-9f31b703c33c",
-        intro: "17最純真最可愛的兔子 / 巧手手工 / 河北人"
+        intro: "巧手手工 / 河北人"
     },
     {
         date: "02/22",
         name: "白玉🖤",
         zodiac: "雙魚座",
         url: "https://17.live/zh-Hant/profile/u/3d07d8f2-08ce-47c7-8c0f-57dc5b770980",
-        intro: "INTJ / 高雄燒聲奧米加咆哮獸 / 神秘M屬性 / 喜歡被叫大摳呆 大咖撐 / 黑暗系瘋癲兇猛主播 / 現居高雄"
+        intro: "INTJ / OBS / 高雄燒聲奧米加咆哮獸 / 神秘M屬性 / 喜歡被叫大摳呆 大咖撐 / 黑暗系瘋癲兇猛主播 / 現居高雄"
     },
     {
         date: "03/23",
@@ -50,14 +50,14 @@ const streamersDatabase = [
         name: "🎀伊娜いな",
         zodiac: "獅子座",
         url: "https://17.live/zh-Hant/profile/u/ae0a569d-23ff-4f7d-b577-e955028ead32",
-        intro: "INTJ / 台中燒酒螺魔幻閃身步 / 終極密碼小遊戲 / 互動系聊天主播"
+        intro: "INTJ / OBS / 台中燒酒螺魔幻閃身步 / 終極密碼小遊戲 / 看起來高冷實際超好聊的互動系聊天主播 / 我才沒有恰北北！💢 / 多誇誇我！"
     },
     {
         date: "10/09",
         name: "希璐🤍",
         zodiac: "天秤座",
         url: "https://17.live/zh-Hant/profile/u/a4c34c25-9d7d-4b13-bc1c-beba621813c3",
-        intro: "ENFP / 高雄瘋癲芋頭西米露 / 天天都在哭?的主播 / 自虐加碼無極限 / 現居高雄"
+        intro: "ENFP / OBS / 高雄瘋癲芋頭西米露 / 天天都在哭?的主播 / 自虐加碼無極限 / 現居高雄"
     },
     {
         date: "11/16",
@@ -71,7 +71,7 @@ const streamersDatabase = [
         name: "九玥99",
         zodiac: "射手座",
         url: "https://17.live/zh-Hant/profile/u/781245ab-f533-4517-8a1b-f1012ed7bdcb",
-        intro: "隱居直播圈的土匪 / 專業S扭舞蹈深蹲主播 / 刀馬 / 現居福建"
+        intro: "隱居直播圈的土匪 / 專業S扭舞蹈深蹲主播 / 會跳刀馬&火車搖 / 現居福建"
     },
     {
         date: "12/16",
@@ -92,20 +92,20 @@ const streamersDatabase = [
         name: "林昀心💛",
         zodiac: "射手座",
         url: "https://17.live/s/u/a7134ce0-8d72-4d5c-b30a-cf572e553c80",
-        intro: "古靈精怪/實力唱將/總是出乎意料的主播"
+        intro: "古靈精怪 / 實力唱將 / 總是出乎意料的主播"
     },
     {
         date: "12/23",
         name: "💎魅寶💎",
         zodiac: "魔羯座",
         url: "https://17.live/zh-Hant/profile/u/7d664b0a-77fb-475f-9796-68d8d997beb4",
-        intro: "甜甜系聊天主播 / 現居??"
+        intro: "火辣甜甜系聊天主播 / 現居??"
     },
     {
         date: "12/28",
         name: "哈娜Hana🌸",
         zodiac: "魔羯座",
         url: "https://17.live/s/u/03dc97e9-5577-4dd7-9e2d-1238248381fd",
-        intro: "INFP / 夜貓子 / 韓系聊天主播"
+        intro: "INFP / 夜貓子 / 可愛韓系聊天主播"
     }
 ];
