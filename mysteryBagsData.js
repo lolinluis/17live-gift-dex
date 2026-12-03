@@ -116,8 +116,10 @@ const mysteryBagsDatabase = {
         activityDesc: "常駐型隨機袋-非活動相關",
         items: [
             {tag: "頭獎",name: "大偉哥霸氣超級火箭",rarity: "★★★★★",desc: "【超稀有】觸發跑馬燈全區播報",reward: "11,000 寶寶幣"},
+            {tag: "普獎",name: "雪花火箭",rarity: "★★★☆☆",desc: "【特別獎勵】幸運小獎獎勵",reward: "2,999 寶寶幣"},
 			{tag: "普獎",name: "葡萄火箭",rarity: "★★★☆☆",desc: "【特別獎勵】幸運小獎獎勵",reward: "2,999 寶寶幣"},
             {tag: "普獎",name: "愛神火箭",rarity: "★★☆☆☆",desc: "【特別獎勵】小獎獎勵",reward: "1,299 寶寶幣"},
+            {tag: "普獎",name: "繽紛火箭",rarity: "★★☆☆☆",desc: "【特別獎勵】小獎獎勵",reward: "1,999 寶寶幣"},
             {tag: "普獎",name: "幽靈火箭",rarity: "★★☆☆☆",desc: "【特別獎勵】小獎獎勵",reward: "888 寶寶幣"},
             {tag: "普獎",name: "航天火箭",rarity: "★★☆☆☆",desc: "【特別獎勵】小獎獎勵",reward: "888 寶寶幣"},
             {tag: "普獎",name: "甜點火箭",rarity: "★★☆☆☆",desc: "【特別獎勵】小獎獎勵",reward: "888 寶寶幣"},
