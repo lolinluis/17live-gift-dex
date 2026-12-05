@@ -232,6 +232,7 @@ const mysteryBagsDatabase = {
 			{tag: "三獎",name: "你是我的天使 (5倍)",rarity: "★★★★☆",desc: "【小獎】幸運小獎",reward: "20,000 寶寶幣"},
             {tag: "四獎",name: "海上假期(大) (3.7倍)",rarity: "★★★☆☆",desc: "【小獎】幸運小獎",reward: "15,000 寶寶幣"},
 			{tag: "五獎",name: "豪華珍奶寶寶(大) (2.5倍)",rarity: "★★★☆☆",desc: "【小獎】幸運小獎",reward: "10,000 寶寶幣"},
+            {tag: "五獎",name: "龍寶寶 (2.5倍)",rarity: "★★★☆☆",desc: "【小獎】幸運小獎",reward: "10,000 寶寶幣"},
 			{tag: "普獎",name: "為你傾心 (1.2倍)",rarity: "★★☆☆☆",desc: "【小獎】幸運小獎",reward: "4,999 寶寶幣"},
 			{tag: "普獎",name: "享受時光 (1倍)",rarity: "★★☆☆☆",desc: "【小獎】幸運小獎",reward: "3,999 寶寶幣"},
             {tag: "普獎",name: "17驚喜 (0.8倍)",rarity: "★☆☆☆☆",desc: "【普獎】虧了～",reward: "3,000 寶寶幣"},
