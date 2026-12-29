@@ -61,13 +61,6 @@ const streamersDatabase = [
     },
     {
         date: "12/17",
-        name: "美琪maggie🎗",
-        zodiac: "射手座",
-        url: "https://17.live/zh-Hant/profile/u/22df38fe-c225-4053-b749-407cc73a2f9e",
-        intro: "專業歌唱主播 / 有出單曲EDM / 現居??"
-    },
-    {
-        date: "12/17",
         name: "林昀心💛",
         zodiac: "射手座",
         url: "https://17.live/s/u/a7134ce0-8d72-4d5c-b30a-cf572e553c80",
